@@ -1,0 +1,39 @@
+Profile icon sources (retrieved 2026-12-01)
+
+Brand artwork is stored without recoloring, redrawing, or cropping.
+CSS scales it proportionally. Trademarks belong to their respective owners.
+
+google-scholar.ico
+  Official Google Scholar website favicon:
+  https://scholar.google.com/favicon.ico
+
+orcid.svg
+  Official ORCID website vector icon:
+  https://orcid.org/assets/vectors/orcid.logo.icon.svg
+  https://info.orcid.org/brand-guidelines/
+  ORCID, the ORCID logo, and the iD logo are trademarks of ORCID, Inc.
+
+linkedin.png
+  LI-In-Bug.png from LinkedIn's official [in] logo download:
+  https://brand.linkedin.com/downloads
+  https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/logos/in-logo.zip
+
+github.svg
+  GitHub Logos/SVG/GitHub_Invertocat_Black.svg from the official brand toolkit:
+  https://brand.github.com/foundations/logo
+  https://brand.github.com/GitHub_Logos.zip
+
+cv.svg
+  Academicons ai-cv, original SVG from the project repository.
+  Academicons by James Walsh and Katja Bercic.
+  This is a general-purpose CV symbol, not a platform brand logo.
+  https://jpswalsh.github.io/academicons/
+  https://raw.githubusercontent.com/jpswalsh/academicons/master/svg/cv.svg
+  SIL Open Font License 1.1: see LICENSE-academicons.txt.
+
+email.svg
+  Google Material Icons: email, Outlined, 24px.
+  This is a general-purpose email symbol, not an email provider brand.
+  https://github.com/google/material-design-icons
+  https://raw.githubusercontent.com/google/material-design-icons/master/src/communication/email/materialiconsoutlined/24px.svg
+  Apache License 2.0: see LICENSE-material-icons.txt.
